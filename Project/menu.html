@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Miss Vee's Cuisine - Menu</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="menu.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+    <header class="site-header">
+
+    <a class="brand" href="index.html" aria-label="Miss Vee's Cuisine home">
+      <img src="miss-vees-logo.jpg" alt="Miss Vee's Cuisine logo">
+      <span class="brand-text">
+        <span class="brand-name">Miss Vee's </span>
+        <span class="brand-sub"><b>Cuisine</b></span>
+      </span>
+    </a>
+    <nav aria-label="Main navigation" class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">Our Story</a>
+      <a href="#order">Order</a>
+    </nav>
+    <a class="to-menu" href="menu.html">Order now <span>↗</span></a>
+  </header>
+
+  <main id="mvc-menu-page" class="mvc-page">
+    <section class="mvc-main" aria-labelledby="mvc-menu-heading">
+      <div class="mvc-top">
+        <div>
+          <p class="mvc-crave">MADE FOR YOUR CRAVINGS</p>
+          <h1 id="mvc-menu-heading" class="mvc-title">Our Menu</h1>
+          <span class="mvc-title-underline" aria-hidden="true"></span>
+        </div>
+        <p class="mvc-subcopy">Choose your favourites and add them to your order.</p>
+      </div>
+
+      <div class="mvc-category-grid">
+        <!-- RICE SELECTION -->
+        <article class="mvc-card" id="mvc-cat-rice">
+          <div class="mvc-card-banner">
+            <h2 class="mvc-card-title">RICE SELECTION <span>✦</span></h2>
+          </div>
+          <div class="mvc-card-media">
+            <img src="pilau-rice.jpg" alt="Rice Selection" class="mvc-card-img">
+          </div>
+          <ul class="mvc-item-list">
+            <li class="mvc-item-row">
+              <span class="mvc-item-name">Pilau Rice</span>
+              <div class="mvc-item-right">
+                <span class="mvc-item-price">UGX 2,000</span>
+                <button type="button" class="mvc-add-btn" data-mvc-id="pilau-rice" data-mvc-name="Pilau Rice" data-mvc-price="2000" aria-label="Add Pilau Rice to order">+</button>
+              </div>
+            </li>
+            <li class="mvc-item-row">
+              <span class="mvc-item-name">Vegetable Rice</span>
+              <div class="mvc-item-right">
+                <span class="mvc-item-price">UGX 1,500</span>
+                <button type="button" class="mvc-add-btn" data-mvc-id="vegetable-rice" data-mvc-name="Vegetable Rice" data-mvc-price="1500" aria-label="Add Vegetable Rice to order">+</button>
+              </div>
+            </li>
+            <li class="mvc-item-row">
+              <span class="mvc-item-name">Poke Bowl</span>
+              <div class="mvc-item-right">
+                <span class="mvc-item-price">UGX 3,000</span>
+                <button type="button" class="mvc-add-btn" data-mvc-id="poke-bowl" data-mvc-name="Poke Bowl" data-mvc-price="3000" aria-label="Add Poke Bowl to order">+</button>
+              </div>
+            </li>
+          </ul>
+        </article>
+
+        <!-- STEWS & CURRIES -->
+        <article class="mvc-card" id="mvc-cat-stews">
+          <div class="mvc-card-banner">
+            <h2 class="mvc-card-title">STEWS &amp; CURRIES <span>✦</span></h2>
+          </div>
+          <div class="mvc-card-media">
+            <img src="chicken-gravy.jpg" alt="Stews and Curries" class="mvc-card-img">
+          </div>
+          <ul class="mvc-item-list">
+            <li class="mvc-item-row">
+              <span class="mvc-item-name">Chicken Curry</span>
+              <div class="mvc-item-right">
+                <span class="mvc-item-price">UGX 3,800</span>
+                <button type="button" class="mvc-add-btn" data-mvc-id="chicken-curry" data-mvc-name="Chicken Curry" data-mvc-price="3800" aria-label="Add Chicken Curry to order">+</button>
+              </div>
+            </li>
+            <li class="mvc-item-row">
+              <span class="mvc-item-name">Bean Curry</span>
+              <div class="mvc-item-right">
+                <span class="mvc-item-price">UGX 2,800</span>
+                <button type="button" class="mvc-add-btn" data-mvc-id="bean-curry" data-mvc-name="Bean Curry" data-mvc-price="2800" aria-label="Add Bean Curry to order">+</button>
+              </div>
+            </li>
+            <li class="mvc-item-row">
+              <span class="mvc-item-name">Pea Curry</span>
+              <div class="mvc-item-right">
+                <span class="mvc-item-price">UGX 2,800</span>
+                <button type="button" class="mvc-add-btn" data-mvc-id="pea-curry" data-mvc-name="Pea Curry" data-mvc-price="2800" aria-label="Add Pea Curry to order">+</button>
+              </div>
+            </li>
+            <li class="mvc-item-row">
+              <span class="mvc-item-name">Pork Stew</span>
+              <div class="mvc-item-right">
+                <span class="mvc-item-price">UGX 3,800</span>
+                <button type="button" class="mvc-add-btn" data-mvc-id="pork-stew" data-mvc-name="Pork Stew" data-mvc-price="3800" aria-label="Add Pork Stew to order">+</button>
+              </div>
+            </li>
+          </ul>
+        </article>
+
+        <!-- PASTA -->
+        <article class="mvc-card" id="mvc-cat-pasta">
+          <div class="mvc-card-banner">
+            <h2 class="mvc-card-title">PASTA <span>✦</span></h2>
+          </div>
+          <div class="mvc-card-media">
+            <img src="pasta.jpg" alt="Pasta Selection" class="mvc-card-img">
+          </div>
+          <ul class="mvc-item-list">
+            <li class="mvc-item-row">
+              <span class="mvc-item-name">Creamy Pesto Rigatoni</span>
+              <div class="mvc-item-right">
+                <span class="mvc-item-price">UGX 3,000</span>
+                <button type="button" class="mvc-add-btn" data-mvc-id="creamy-pesto-rigatoni" data-mvc-name="Creamy Pesto Rigatoni" data-mvc-price="3000" aria-label="Add Creamy Pesto Rigatoni to order">+</button>
+              </div>
+            </li>
+            <li class="mvc-item-row">
+              <span class="mvc-item-name">Pasta Salad</span>
+              <div class="mvc-item-right">
+                <span class="mvc-item-price">UGX 3,000</span>
+                <button type="button" class="mvc-add-btn" data-mvc-id="pasta-salad" data-mvc-name="Pasta Salad" data-mvc-price="3000" aria-label="Add Pasta Salad to order">+</button>
+              </div>
+            </li>
+          </ul>
+        </article>
+
+        <!-- SAVOURY BITES -->
+        <article class="mvc-card" id="mvc-cat-bites">
+          <div class="mvc-card-banner">
+            <h2 class="mvc-card-title">SAVOURY BITES <span>✦</span></h2>
+          </div>
+          <div class="mvc-card-media">
+            <img src="savoury-bites.jpg" alt="Savoury Bites" class="mvc-card-img">
+          </div>
+          <ul class="mvc-item-list">
+            <li class="mvc-item-row">
+              <span class="mvc-item-name">Chapati (3)</span>
+              <div class="mvc-item-right">
+                <span class="mvc-item-price">UGX 1,000</span>
+                <button type="button" class="mvc-add-btn" data-mvc-id="chapati-3" data-mvc-name="Chapati (3)" data-mvc-price="1000" aria-label="Add Chapati (3) to order">+</button>
+              </div>
+            </li>
+            <li class="mvc-item-row">
+              <span class="mvc-item-name">Sticky Wings (8)</span>
+              <div class="mvc-item-right">
+                <span class="mvc-item-price">UGX 3,500</span>
+                <button type="button" class="mvc-add-btn" data-mvc-id="sticky-wings-8" data-mvc-name="Sticky Wings (8)" data-mvc-price="3500" aria-label="Add Sticky Wings (8) to order">+</button>
+              </div>
+            </li>
+            <li class="mvc-item-row">
+              <span class="mvc-item-name">Baked Drumsticks (4)</span>
+              <div class="mvc-item-right">
+                <span class="mvc-item-price">UGX 2,500</span>
+                <button type="button" class="mvc-add-btn" data-mvc-id="baked-drumsticks-4" data-mvc-name="Baked Drumsticks (4)" data-mvc-price="2500" aria-label="Add Baked Drumsticks (4) to order">+</button>
+              </div>
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="order" class="mvc-order-section" aria-labelledby="mvc-order-heading">
+      <div class="mvc-order-grid">
+        <div class="mvc-order-intro">
+          <h2 id="mvc-order-heading" class="mvc-order-title">
+            Your next favourite meal is just an order away.
+          </h2>
+          <p class="mvc-order-desc">
+            Add your selections to the basket, fill in your delivery details and send your order through WhatsApp.
+          </p>
+          <p class="mvc-order-note">
+            <span class="mvc-heart" aria-hidden="true">♡</span>
+            Orders should be placed at least 12 hours before your preferred delivery time. We only take orders on weekdays. Thank you for your understanding.
+          </p>
+        </div>
+
+        <div class="mvc-order-panel">
+          <div id="mvc-basket-items" class="mvc-basket-items">
+            <p id="mvc-empty-basket-msg" class="mvc-empty-msg">
+              Your basket is waiting for something delicious.
+            </p>
+          </div>
+
+          <div class="mvc-total-row">
+            <span class="mvc-total-label">Total</span>
+            <span id="mvc-order-total" class="mvc-total-value">UGX 0</span>
+          </div>
+
+          <form id="mvc-order-form" class="mvc-form" novalidate>
+            <div class="mvc-field">
+              <label for="mvc-customer-name" class="mvc-label">Your name</label>
+              <input
+                type="text" id="mvc-customer-name" name="customerName" class="mvc-input"  placeholder="e.g. Valerie San" required>
+            </div>
+
+            <div class="mvc-field">
+              <label for="mvc-customer-phone" class="mvc-label">Phone number</label>
+              <input
+                type="tel" id="mvc-customer-phone" name="customerPhone" class="mvc-input" placeholder="e.g. 07XXXXXXXXX" required>
+            </div>
+
+            <div class="mvc-field">
+              <label for="mvc-delivery-location" class="mvc-label">Delivery location</label>
+              <input
+                type="text" id="mvc-delivery-location" name="deliveryLocation" class="mvc-input" placeholder="Area, street or landmark" required             >
+            </div>
+
+            <div class="mvc-field">
+              <label for="mvc-delivery-date" class="mvc-label">Preferred delivery date</label>
+              <input
+                type="date" id="mvc-delivery-date" name="deliveryDate" class="mvc-input" required>
+            </div>
+
+            <div class="mvc-field">
+              <label for="mvc-delivery-time" class="mvc-label">Preferred delivery time</label>
+              <input
+                type="time" id="mvc-delivery-time" name="deliveryTime" class="mvc-input"required>
+            </div>
+
+            <div class="mvc-field">
+              <label for="mvc-extra-notes" class="mvc-label">
+                Extra instructions <span class="mvc-optional">(optional)</span>
+              </label>
+              <textarea id="mvc-extra-notes" name="extraNotes"class="mvc-textarea" rows="3" placeholder="Any special requests?"> </textarea>
+            </div>
+
+            <p id="mvc-form-feedback" class="mvc-feedback" role="status" aria-live="polite"></p>
+
+            <button type="submit" id="mvc-submit-order-btn" class="mvc-submit-btn">
+              Send Order via WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="footer-brand" href="index.html">Miss Vee's Cuisine</a>
+    <p>Delicious, homemade meals made with love.</p>
+    <div class="footer-links"><a href="menu.html">Menu</a><a href="about.html">Our Story</a></div>
+    <small>© <span id="year"></span> Miss Vee's Cuisine. All rights reserved.</small>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>

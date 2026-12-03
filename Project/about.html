@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Story</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="about.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header class="site-header">
+
+    <a class="brand" href="index.html" aria-label="Miss Vee's Cuisine home">
+      <img src="miss-vees-logo.jpg" alt="Miss Vee's Cuisine logo">
+      <span class="brand-text">
+        <span class="brand-name">Miss Vee's </span>
+        <span class="brand-sub"><b>Cuisine</b></span>
+      </span>
+    </a>
+    <nav aria-label="Main navigation" class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">Our Story</a>
+      </nav>
+    <a class="to-menu" href="menu.html">Order now <span>↗</span></a>
+  </header>
+  
+  <main>
+    <section class="story" id="about">
+      <p class="main-title">A LITTLE SOMETHING ABOUT US</p>
+      <h2>Good food. Warm hearts.</h2>
+      <p class="lead">
+        We're open and ready to serve your weekday dinners. From East African favourites to comforting pasta and savoury
+        bites, there's something lovely waiting for you❤️.
+      </p>
+      <p class="note">Please place orders at least 12 hours in advance and remember orders are taken on weekdays only.</p>
+
+      <div class="about-gallery">
+        <figure class="about-card">
+          <img src="loyalty-card.png" alt="Miss Vee's Cuisine loyalty card">
+          <figcaption>Loyalty perks</figcaption>
+        </figure>       
+
+        <figure class="about-card">
+          <img src="poster.png" alt="Miss Vee's Cuisine Too tired to cook poster">
+          <figcaption>Easy weekday dinners</figcaption>
+        </figure> <figure class="about-card">
+          <img src="apron.png" alt="Miss Vee's Cuisine burgundy apron with yellow tie">
+          <figcaption>Homemade care</figcaption>
+        </figure>
+
+        
+</div>
+  </section>
+  </main>
+
+  
+
+
+
+<footer>
+    <a class="footer-brand" href="index.html">Miss Vee's Cuisine</a>
+    <p>Delicious, homemade meals made with love.</p>
+    <div class="footer-links"><a href="menu.html">Menu</a><a href="about.html">Our Story</a></div>
+    <small>© <span id="year"></span> Miss Vee's Cuisine. All rights reserved.</small>
+  </footer>
+<script>
+    const yearElement = document.getElementById('year');
+    const currentYear = new Date().getFullYear();
+    yearElement.textContent = currentYear;
+  </script>
+</body>
+
+</html>
